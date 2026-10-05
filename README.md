@@ -17,6 +17,8 @@ altitude and time in a single request). You can:
 > your flight planning system, dispatch procedures or crew judgement. Severity thresholds are planning
 > defaults you should tune. See [Limitations](#limitations-and-accuracy).
 
+![MVP UI](ScreenShot.png)
+
 ---
 
 ## Contents
