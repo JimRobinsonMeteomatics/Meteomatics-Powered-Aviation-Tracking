@@ -1,7 +1,0 @@
-{
-  "name": "flight-conditions-console",
-  "version": "0.1.0",
-  "private": true,
-  "description": "Operator UI for flight-level weather along airline trajectories (Meteomatics trajectory-4d)",
-  "scripts": { "start": "node server.js" }
-}
